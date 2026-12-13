@@ -1,12 +1,12 @@
 name = "PédiaVerse"
 author = "PédiaVerse"
-version = "2026.12.13-2134"
+version = "2026.12.13-2144"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "355c18e7b162e7867b62b1a9daa9bfedd9e81a218629cc6ca29d062ca873eb90"
+hash = "88d4b56f541172926494eae57bb7c085867ab1369cf80281cb8e1ccd0901c95e"
 
 [versions]
 minecraft = "1.21.1"
