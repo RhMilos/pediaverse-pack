@@ -124,8 +124,8 @@ hash = "9d29ee23cceb481dde0d021a4d0b6bfe8827df22325d0ce3dc5b7cd3882df7dc"
 metafile = true
 
 [[files]]
-file = "mods/pediaquete-0.34.3.jar"
-hash = "4a0d20dd28b5ef2d09999512aa637d17ffe265da7642c6eec4c88c0c564e4968"
+file = "mods/pediaquete-0.34.4.jar"
+hash = "241082dd6a1f78cc2b0e2f4b3946e7cdca08472f012931c3d79492019cbccda8"
 
 [[files]]
 file = "mods/placeholder-api-2.4.2+1.21.pw.toml"
