@@ -190,7 +190,7 @@ hash = "0b65bfab764819a9447e562686edf1ddcfb08d4956bc9b538d358685c6c8f4b4"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/chip_joueur.png"
-hash = "40ac46da8a3b9c3df936a3cee4c1f1d11b6541041f062465f3690c603f184e6a"
+hash = "2e6c739b7a0a43705938840647aa03225df4278263055a6ea989f08495248db3"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/chip_version.png"
@@ -510,7 +510,7 @@ hash = "236f210b7901b9dd0dd5697273e2b852de10ce9b7cac8d9da87075ec2abad764"
 
 [[files]]
 file = "config/fancymenu/customization/pediaverse_ecran_titre.txt"
-hash = "9f95c063533142c65a3e4b631bca1e607323ad4dae5f2e503c0c322312aa9a3b"
+hash = "fe02c4fb189f5ff91673ab59c214b8cecd85c9db23cf5a0039529486df321921"
 
 [[files]]
 file = "config/fancymenu/customization/pv_chargement.txt"
