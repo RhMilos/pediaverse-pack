@@ -3,7 +3,7 @@ type = fancymenu_layout
 layout-meta {
   identifier = pv_menu_pause
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797804596960
+  last_edited_time = 1797805062006
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
@@ -298,29 +298,19 @@ element {
 }
 
 element {
-  element_type = text_v2
+  element_type = pediaquete_carte
   instance_identifier = pv_z_decouvertes
   anchor_point = top-right
-  x = -436
+  x = -435
   y = 181
   width = 185
-  height = 14
+  height = 15
   stay_on_screen = false
   appearance_delay = no_delay
   fade_in_v2 = no_fading
   fade_out = no_fading
   load_once_per_session = false
-  source = {"placeholder":"pv_carte","values":{"info":"decouvertes"}}
-  source_mode = direct
-  case_mode = normal
-  scale = 1.3
-  markdown_style_text_color = #FFF3DC
-  markdown_style_text_shadow = true
-  auto_line_wrapping = false
-  enable_scrolling = false
-  user_scrolling = false
-  interactable = false
-  remove_html_breaks = true
+  contenu = decouvertes
 }
 
 element {
