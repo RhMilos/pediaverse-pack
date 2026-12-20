@@ -173,7 +173,7 @@ metafile = true
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "10b912217735203be8e3a5a623637ca95667e754913556a610ec0173e835fed8"
+hash = "0da1ca290038794d6867b5fc8b45da8e4504f32b99e6f2abbc870886226555da"
 
 [[files]]
 file = "config/fancymenu/options.txt"
