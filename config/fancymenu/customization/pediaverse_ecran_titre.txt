@@ -3,7 +3,7 @@ type = fancymenu_layout
 layout-meta {
   identifier = title_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797784827052
+  last_edited_time = 1797785226123
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
@@ -368,23 +368,101 @@ element {
 }
 
 element {
-  element_type = text_v2
-  instance_identifier = pv_t_statut
+  element_type = image
+  instance_identifier = pv_pastille_on
   anchor_point = bottom-right
-  x = -98
-  y = -133
-  width = 63
+  x = -100
+  y = -134
+  width = 65
+  height = 16
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = pv_pastille_on_cond
+  [loading_requirement_container_meta:pv_pastille_on_cond] = [groups:][instances:pv_pastille_on_req;]
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:pv_pastille_on_req] = jensen-tommy.tun.ply.gg
+  source = [source:local]/config/fancymenu/assets/pediaverse/pastille_en_ligne.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = pv_pastille_off
+  anchor_point = bottom-right
+  x = -100
+  y = -134
+  width = 65
+  height = 16
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = pv_pastille_off_cond
+  [loading_requirement_container_meta:pv_pastille_off_cond] = [groups:][instances:pv_pastille_off_req;]
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if_not][req_id:pv_pastille_off_req] = jensen-tommy.tun.ply.gg
+  source = [source:local]/config/fancymenu/assets/pediaverse/pastille_hors_ligne.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = pv_t_statut_on
+  anchor_point = bottom-right
+  x = -100
+  y = -132
+  width = 65
   height = 10
   stay_on_screen = false
   appearance_delay = no_delay
   fade_in_v2 = no_fading
   fade_out = no_fading
   load_once_per_session = false
-  source = ^^^%n%{"placeholder":"serverstatus","values":{"ip":"jensen-tommy.tun.ply.gg"}}%n%^^^
+  element_loading_requirement_container_identifier = pv_t_statut_on_cond
+  [loading_requirement_container_meta:pv_t_statut_on_cond] = [groups:][instances:pv_t_statut_on_req;]
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:pv_t_statut_on_req] = jensen-tommy.tun.ply.gg
+  source = ^^^%n%En ligne%n%^^^
   source_mode = direct
   case_mode = normal
   scale = 1.0
   markdown_style_text_color = #9CF5B8
+  markdown_style_text_shadow = true
+  auto_line_wrapping = false
+  enable_scrolling = false
+  user_scrolling = false
+  interactable = false
+  remove_html_breaks = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = pv_t_statut_off
+  anchor_point = bottom-right
+  x = -100
+  y = -132
+  width = 65
+  height = 10
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = pv_t_statut_off_cond
+  [loading_requirement_container_meta:pv_t_statut_off_cond] = [groups:][instances:pv_t_statut_off_req;]
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if_not][req_id:pv_t_statut_off_req] = jensen-tommy.tun.ply.gg
+  source = ^^^%n%Hors ligne%n%^^^
+  source_mode = direct
+  case_mode = normal
+  scale = 1.0
+  markdown_style_text_color = #FF8A8A
   markdown_style_text_shadow = true
   auto_line_wrapping = false
   enable_scrolling = false

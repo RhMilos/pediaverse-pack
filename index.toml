@@ -185,7 +185,7 @@ hash = "0b65bfab764819a9447e562686edf1ddcfb08d4956bc9b538d358685c6c8f4b4"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/chip_joueur.png"
-hash = "335cf9660636798a3c4be37980ece49c922194a36f09dbf919ab8f113e6ba1a6"
+hash = "8ccfa733cffa7a0040671fbf84bfad0790a958a70651cfe66bfcd221084912e2"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/chip_version.png"
@@ -225,7 +225,7 @@ hash = "5a1f40feab3b099fc34e866a9ae2fb1218194d706f358fb0bc4e358e15a5fd65"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/panneau_serveur.png"
-hash = "bfac56d813b518964223a91b39e17c3fb0f5fa8eb3d0635723a81fada1a73941"
+hash = "813b1e18c7b4b55caf3341e2468eb959b7ee41499207b078e33655a520e5dffc"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/parametres.png"
@@ -234,6 +234,14 @@ hash = "1a8d9c11f4d9472b6f9292a3b23167b38b3f71de3368e7654be7a10f31406cb0"
 [[files]]
 file = "config/fancymenu/assets/pediaverse/parametres_survol.png"
 hash = "d737315bae703173428b0c6f669fd65661db533feedc2488ec6f56ab466bd2ac"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pastille_en_ligne.png"
+hash = "94ec2bc4b696cb5c4974d064f166e780307bf8f43a1a6b2d388e1ac47ca7b224"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pastille_hors_ligne.png"
+hash = "21e1837ff8a2ffd2098e7fab2ee9fcf45022e32ffc38ead4fa796017b32e482e"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/quitter.png"
@@ -245,4 +253,4 @@ hash = "c3e224623fa4f044bf2bd631d6ac6dafcb4514d6f57dc2eda6798b5f84117d2c"
 
 [[files]]
 file = "config/fancymenu/customization/pediaverse_ecran_titre.txt"
-hash = "6b76d270f5c1fc2f3f97e4adf07f4e49266691549f6abaed46a3158d467af901"
+hash = "d895b678302e8f8e88b0e27274ec9ecda095d1defb0e7d7b2684e4297c007668"
