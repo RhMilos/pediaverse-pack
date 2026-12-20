@@ -56,6 +56,11 @@ hash = "663b220ebb7b85a36c95f4d6fa5f6c4430ed141eaeab3e461e818a12df99ad6e"
 metafile = true
 
 [[files]]
+file = "mods/fancy-entity-renderer-fabric-1.21-0.4.9.pw.toml"
+hash = "5d0f8e887c4bdee6fe3ee554bf6278f332a47f8411381a5df47817208faf5ab4"
+metafile = true
+
+[[files]]
 file = "mods/fancymenu_fabric_3.11.2_MC_1.21.1.pw.toml"
 hash = "affdad58ead033d7fd1b63324c2c68c193dd294dbf08a50d17211510dfc3e66c"
 metafile = true
@@ -518,72 +523,72 @@ hash = "cf5200908a374f6d519b92f99a1c678f477ec6f5ef09089ec863da440de96803"
 
 [[files]]
 file = "config/fancymenu/customization/pv_chargement.txt"
-hash = "37adfe38d92300fa6f11bbef629172164872eccd8ee375a23cb8811d5be3b91a"
+hash = "e7bba040690410fa25c2dfdd9a7cfd5941047caebcaca7d81a2dbfc6893fbe6b"
 
 [[files]]
 file = "config/fancymenu/customization/pv_chargement_astuce_1.txt"
-hash = "407c59eeacb578744823fd2914bb22dbe2b473f728762066f7d91f84a77ffdc9"
+hash = "91ff51bc0205d6a3b6be29761567e992db8c8cb4e905f739de12a16a656a241c"
 
 [[files]]
 file = "config/fancymenu/customization/pv_chargement_astuce_2.txt"
-hash = "cc7395c74b50caf02d7a788538ac91c8fb919e4726346c21e9c130b73015e0f6"
+hash = "4a5c6f74b98f7998178e95ec615e2583f3020c7f85a22dadc7554bee58a98e3f"
 
 [[files]]
 file = "config/fancymenu/customization/pv_chargement_astuce_3.txt"
-hash = "db650221d61f730023aecad1661a8bb3a06464a442d0884ba2fe229b02212044"
+hash = "f4b64dba7a40f9b825c41371f351f9817970a548d46f1569a52477f04d9c29d3"
 
 [[files]]
 file = "config/fancymenu/customization/pv_connexion.txt"
-hash = "13df52339d033b01d59006974e42d8f5e74c9724148a90230402e00496109a03"
+hash = "402e756538a6cac273a3f1e04a0c5e9ab9735600c9f7f962c51e5b7281619fe7"
 
 [[files]]
 file = "config/fancymenu/customization/pv_options.txt"
-hash = "1a4c0f4c52966bf986fe8756e39a8f9e69c3b9dd2445da55bfdad788083fbeee"
+hash = "c5620cf846055c6b67e5ce4bdfb117c88ac406421c0b2783bf62c6f30e69f371"
 
 [[files]]
 file = "config/fancymenu/customization/pv_options_accessibilite.txt"
-hash = "35adcaff93ce1bd0cf466f09550cd78f4e352e8db649878c803aceceac29d6a8"
+hash = "2b9a47a812c2f25e94a091b5abb6a0b399d14bf376d0cf1266a0cafc324982fd"
 
 [[files]]
 file = "config/fancymenu/customization/pv_options_commandes.txt"
-hash = "c997cb2087b001cdc10847bc36d4395f2562091daf06ff2887a35a7822b11205"
+hash = "523e1c489864ac6788e669063be98f7d421a53680aec50ddccfa024dfb80bc5b"
 
 [[files]]
 file = "config/fancymenu/customization/pv_options_discussion.txt"
-hash = "a7b758cc33e73325401959450f69618ab2b2b7dbbfe55c0aeecada2f0b470e6e"
+hash = "71896aa19a81aa76be701ac24892a2552e2b5b3f20d345d0bdc4efcb3714b08f"
 
 [[files]]
 file = "config/fancymenu/customization/pv_options_graphismes.txt"
-hash = "5747e773bc58b652f2881ddb77a59a7df1fd4a78cdbc764bc8ba57c34cf85a47"
+hash = "d763a17f3a4d4be617b59f59834f1a5223bb9e64dd15c40c5771aa0caa94bfc2"
 
 [[files]]
 file = "config/fancymenu/customization/pv_options_langue.txt"
-hash = "125293db1cb1c9f4a2e3278958ed5b8bd8be5f07d0e9aecef5a5986657550c9f"
+hash = "82eafedd0a5a53448ad517ebb09e88ea4cf2831d51485761a2b1a4862f2c6cc6"
 
 [[files]]
 file = "config/fancymenu/customization/pv_options_packs.txt"
-hash = "65c0205d886381be47aaf51a91c410f2274ad0448d95a5b2b6c950e0b7896a9b"
+hash = "a2034f53fd5e09b10e2f108c223924c9c5301ec0bf942aadd8546e763afd458b"
 
 [[files]]
 file = "config/fancymenu/customization/pv_options_skin.txt"
-hash = "9b99017a7aeeac1d95c9100e5b040a64f733a58f86fdd5450845313c8ace4b96"
+hash = "23a8f6ac9db84fbb78bb1827bb379d8b887e2c5d853dd27dbb5006e2c21a14e2"
 
 [[files]]
 file = "config/fancymenu/customization/pv_options_sodium.txt"
-hash = "eda012b073e4521556a39b1fdf128dfa0425f4b35716f188bff55c557b2dea7c"
+hash = "4c1f3e6cc7ef9701bf8fcab2477e5e12a4bdea43d64407a6fab9bef11eac628a"
 
 [[files]]
 file = "config/fancymenu/customization/pv_options_son.txt"
-hash = "f36f8551ee733da6eb4d6cace71addd5ef0639727921a723c759825c0c934103"
+hash = "1f01100e60608b1e985d15d2e8246ac43f33b8c00c935736c0249cb478cdb49d"
 
 [[files]]
 file = "config/fancymenu/customization/pv_pause.txt"
-hash = "86cb42cabc2d3b675814c966ba38af78ca73c70b6dd6140d39357c415f0a871b"
+hash = "786adde43dbdca27f54b2c7ac9f2c8d7cccad156d111920466ba5487c693b744"
 
 [[files]]
 file = "config/fancymenu/customization/pv_terrain.txt"
-hash = "9dca4de1aca0f5a6faa051c84e2fb2d3f3e20736e419439366190d3e0965c7b4"
+hash = "f4b2768f9c8ecae7cdc38548692d17f0dad4d0d66a5488f28c2370cf63d3582b"
 
 [[files]]
 file = "config/fancymenu/customization/pv_terrain_local.txt"
-hash = "02f0f451ad4be536780a4af2ba61f2c63abed7892d6cb94cc124efeb7c423f99"
+hash = "d02f1f3daa829ba0a116c254148f71f12435e4310fa25c6f425329d2aa7c27e7"
