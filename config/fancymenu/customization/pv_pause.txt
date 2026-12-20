@@ -1,9 +1,9 @@
 type = fancymenu_layout
 
 layout-meta {
-  identifier = pause_screen
+  identifier = pv_menu_pause
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797787710256
+  last_edited_time = 1797789039333
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
@@ -37,100 +37,79 @@ customization {
   baseheight = 1080
 }
 
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = mc_pausescreen_advancements_button
-  is_hidden = true
-}
-
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = mc_pausescreen_stats_button
-  is_hidden = true
-}
-
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = mc_pausescreen_feedback_button
-  is_hidden = true
-}
-
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = mc_pausescreen_report_bugs_button
-  is_hidden = true
-}
-
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = mc_pausescreen_lan_button
-  is_hidden = true
-}
-
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = 504272
-  is_hidden = true
-}
-
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = 504296
-  is_hidden = true
-}
-
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = mc_pausescreen_return_to_game_button
-  is_hidden = false
+element {
+  element_type = custom_button
+  instance_identifier = pv_z_reprendre
   anchor_point = top-left
   x = 48
   y = 110
   width = 270
   height = 38
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
   label = 
   backgroundnormal = [source:local]/config/fancymenu/assets/pediaverse/pause/bouton_reprendre.png
   backgroundhovered = [source:local]/config/fancymenu/assets/pediaverse/pause/bouton_reprendre_survol.png
+  transparent_background = false
   nine_slice_custom_background = false
   restartbackgroundanimations = true
   navigatable = true
-  stay_on_screen = false
+  [executable_action_instance:pv_z_reprendre_action0][action_type:closegui] = 
+  button_element_executable_block_identifier = pv_z_reprendre_bloc
+  [executable_block:pv_z_reprendre_bloc][type:generic] = [executables:pv_z_reprendre_action0;]
 }
 
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = mc_pausescreen_options_button
-  is_hidden = false
+element {
+  element_type = custom_button
+  instance_identifier = pv_z_parametres
   anchor_point = top-left
   x = 48
   y = 196
   width = 270
   height = 38
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
   label = 
   backgroundnormal = [source:local]/config/fancymenu/assets/pediaverse/pause/bouton_parametres.png
   backgroundhovered = [source:local]/config/fancymenu/assets/pediaverse/pause/bouton_parametres_survol.png
+  transparent_background = false
   nine_slice_custom_background = false
   restartbackgroundanimations = true
   navigatable = true
-  stay_on_screen = false
+  [executable_action_instance:pv_z_parametres_action0][action_type:opengui] = options_screen
+  button_element_executable_block_identifier = pv_z_parametres_bloc
+  [executable_block:pv_z_parametres_bloc][type:generic] = [executables:pv_z_parametres_action0;]
 }
 
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = mc_pausescreen_disconnect_button
-  is_hidden = false
+element {
+  element_type = custom_button
+  instance_identifier = pv_z_deconnecter
   anchor_point = top-left
   x = 48
   y = 244
   width = 270
   height = 38
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
   label = 
   backgroundnormal = [source:local]/config/fancymenu/assets/pediaverse/pause/bouton_deconnecter.png
   backgroundhovered = [source:local]/config/fancymenu/assets/pediaverse/pause/bouton_deconnecter_survol.png
+  transparent_background = false
   nine_slice_custom_background = false
   restartbackgroundanimations = true
   navigatable = true
-  stay_on_screen = false
+  [executable_action_instance:pv_z_deconnecter_action0][action_type:disconnect_server_or_world] = title_screen
+  button_element_executable_block_identifier = pv_z_deconnecter_bloc
+  [executable_block:pv_z_deconnecter_bloc][type:generic] = [executables:pv_z_deconnecter_action0;]
 }
 
 element {
@@ -245,23 +224,21 @@ element {
 }
 
 element {
-  element_type = player_entity_v2
+  element_type = image
   instance_identifier = pv_z_skin
   anchor_point = top-right
-  x = -583
+  x = -552
   y = 97
-  width = 125
+  width = 62
   height = 125
   stay_on_screen = false
   appearance_delay = no_delay
   fade_in_v2 = no_fading
   fade_out = no_fading
   load_once_per_session = false
-  copy_client_player = true
-  auto_skin = true
-  auto_cape = true
-  showname = false
-  follow_mouse = false
-  head_follows_mouse = true
-  body_follows_mouse = false
+  source = [source:web]https://mc-heads.net/body/{"placeholder":"playername"}/62
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
 }
