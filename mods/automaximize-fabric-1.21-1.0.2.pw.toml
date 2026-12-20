@@ -1,0 +1,8 @@
+name = "automaximize-fabric-1.21-1.0.2"
+filename = "automaximize-fabric-1.21-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VBk60k27/versions/LBnhnDrL/automaximize-fabric-1.21-1.0.2.jar"
+hash-format = "sha1"
+hash = "5cd373edcf8a1473eaa2ae6932c9da33a5ab2b8c"

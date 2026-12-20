@@ -6,6 +6,11 @@ hash = "239f48f466fd3727c5eb448728632344680efd071415df1a3c36a64073dbb651"
 metafile = true
 
 [[files]]
+file = "mods/automaximize-fabric-1.21-1.0.2.pw.toml"
+hash = "5c9673fd01ed63c7a36c99148b05583cae8f650afd0899a7b71fb3c2bcdde242"
+metafile = true
+
+[[files]]
 file = "mods/Axiom-6.1.5-for-MC1.21.1.pw.toml"
 hash = "980f72ff08f7bbe5e4e236ab31ebfd3b8c9ff1bdc57ef6f6b04dd53089999afb"
 metafile = true
