@@ -1,0 +1,8 @@
+name = "fancymenu_fabric_3.11.2_MC_1.21.1"
+filename = "fancymenu_fabric_3.11.2_MC_1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Wq5SjeWM/versions/TigJYIK4/fancymenu_fabric_3.11.2_MC_1.21.1.jar"
+hash-format = "sha1"
+hash = "6a552809f1ee0341775dbfbc7116100358d17e96"

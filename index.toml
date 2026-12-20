@@ -26,6 +26,11 @@ hash = "9190648e40578c5872654ca8ea00a6aae2ad086c3fd7ae1183ef1cf1393bc968"
 metafile = true
 
 [[files]]
+file = "mods/drippyloadingscreen_fabric_3.2.1_MC_1.21.1.pw.toml"
+hash = "93318647236f1113f171ddda1d61b60d3835d82be3879939bf67e72b75c9bc4a"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.pw.toml"
 hash = "59f3712b52a3fbc751d27a5312531378e8259290528e65bf77bb53d32f6ec992"
 metafile = true
@@ -43,6 +48,11 @@ metafile = true
 [[files]]
 file = "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.pw.toml"
 hash = "663b220ebb7b85a36c95f4d6fa5f6c4430ed141eaeab3e461e818a12df99ad6e"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu_fabric_3.11.2_MC_1.21.1.pw.toml"
+hash = "affdad58ead033d7fd1b63324c2c68c193dd294dbf08a50d17211510dfc3e66c"
 metafile = true
 
 [[files]]
@@ -67,6 +77,11 @@ metafile = true
 [[files]]
 file = "mods/journeymap-fabric-1.21.1-6.0.9.pw.toml"
 hash = "140a947df5fb5d478bc944f0b8d29073250dcd4544c633042127e4710528684d"
+metafile = true
+
+[[files]]
+file = "mods/konkrete_fabric_1.9.9_MC_1.21.pw.toml"
+hash = "b1dae82d5f09d04eee2c3dfdd8ffc4a68d3b952f7d3aa642c40f692d4d4deb7f"
 metafile = true
 
 [[files]]
@@ -102,6 +117,11 @@ metafile = true
 [[files]]
 file = "mods/mcw-mcwwindows-2.4.2-mc1.21.1fabric.pw.toml"
 hash = "ce7155db4942035d3da5cc59a650fe67779645e13c5e0f242e79d7dd1931e197"
+metafile = true
+
+[[files]]
+file = "mods/melody_fabric_1.0.10_MC_1.21.pw.toml"
+hash = "3d5a593a13182f3594e66e5805485e8868cdde8a81b0641e2434031665c48cde"
 metafile = true
 
 [[files]]

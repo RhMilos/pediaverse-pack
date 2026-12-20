@@ -1,0 +1,8 @@
+name = "drippyloadingscreen_fabric_3.2.1_MC_1.21.1"
+filename = "drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v3CYg2V9/versions/IzxVm7Sl/drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar"
+hash-format = "sha1"
+hash = "7d4f30e64f9a9b05c1203c3489d601f31b299c3c"
