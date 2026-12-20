@@ -3,7 +3,7 @@ type = fancymenu_layout
 layout-meta {
   identifier = skin_customization_screen
   render_custom_elements_behind_vanilla = true
-  last_edited_time = 1797789161753
+  last_edited_time = 1797804596961
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false

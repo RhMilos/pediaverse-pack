@@ -3,7 +3,7 @@ type = fancymenu_layout
 layout-meta {
   identifier = pv_menu_pause
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797789161751
+  last_edited_time = 1797804596960
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
@@ -227,10 +227,10 @@ element {
   element_type = player_entity_v2
   instance_identifier = pv_z_skin
   anchor_point = top-right
-  x = -583
-  y = 97
-  width = 125
-  height = 125
+  x = -570
+  y = 107
+  width = 100
+  height = 100
   stay_on_screen = false
   appearance_delay = no_delay
   fade_in_v2 = no_fading
@@ -243,4 +243,236 @@ element {
   follow_mouse = false
   head_follows_mouse = true
   body_follows_mouse = false
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = pv_z_temps
+  anchor_point = top-right
+  x = -436
+  y = 124
+  width = 185
+  height = 14
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = {"placeholder":"pv_carte","values":{"info":"temps"}}
+  source_mode = direct
+  case_mode = normal
+  scale = 1.3
+  markdown_style_text_color = #FFF3DC
+  markdown_style_text_shadow = true
+  auto_line_wrapping = false
+  enable_scrolling = false
+  user_scrolling = false
+  interactable = false
+  remove_html_breaks = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = pv_z_argent
+  anchor_point = top-right
+  x = -240
+  y = 124
+  width = 185
+  height = 14
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = {"placeholder":"pv_carte","values":{"info":"argent"}}
+  source_mode = direct
+  case_mode = normal
+  scale = 1.3
+  markdown_style_text_color = #FFF3DC
+  markdown_style_text_shadow = true
+  auto_line_wrapping = false
+  enable_scrolling = false
+  user_scrolling = false
+  interactable = false
+  remove_html_breaks = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = pv_z_decouvertes
+  anchor_point = top-right
+  x = -436
+  y = 181
+  width = 185
+  height = 14
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = {"placeholder":"pv_carte","values":{"info":"decouvertes"}}
+  source_mode = direct
+  case_mode = normal
+  scale = 1.3
+  markdown_style_text_color = #FFF3DC
+  markdown_style_text_shadow = true
+  auto_line_wrapping = false
+  enable_scrolling = false
+  user_scrolling = false
+  interactable = false
+  remove_html_breaks = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = pv_z_zone
+  anchor_point = top-right
+  x = -240
+  y = 181
+  width = 185
+  height = 14
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = {"placeholder":"pv_carte","values":{"info":"zone"}}
+  source_mode = direct
+  case_mode = normal
+  scale = 1.3
+  markdown_style_text_color = #FFF3DC
+  markdown_style_text_shadow = true
+  auto_line_wrapping = false
+  enable_scrolling = false
+  user_scrolling = false
+  interactable = false
+  remove_html_breaks = true
+}
+
+element {
+  element_type = pediaquete_carte
+  instance_identifier = pv_z_pokemon_1
+  anchor_point = top-right
+  x = -582
+  y = 280
+  width = 80
+  height = 45
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  contenu = pokemon_1
+}
+
+element {
+  element_type = pediaquete_carte
+  instance_identifier = pv_z_pokemon_2
+  anchor_point = top-right
+  x = -494
+  y = 280
+  width = 80
+  height = 45
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  contenu = pokemon_2
+}
+
+element {
+  element_type = pediaquete_carte
+  instance_identifier = pv_z_pokemon_3
+  anchor_point = top-right
+  x = -406
+  y = 280
+  width = 80
+  height = 45
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  contenu = pokemon_3
+}
+
+element {
+  element_type = pediaquete_carte
+  instance_identifier = pv_z_pokemon_4
+  anchor_point = top-right
+  x = -319
+  y = 280
+  width = 80
+  height = 45
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  contenu = pokemon_4
+}
+
+element {
+  element_type = pediaquete_carte
+  instance_identifier = pv_z_pokemon_5
+  anchor_point = top-right
+  x = -231
+  y = 280
+  width = 80
+  height = 45
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  contenu = pokemon_5
+}
+
+element {
+  element_type = pediaquete_carte
+  instance_identifier = pv_z_pokemon_6
+  anchor_point = top-right
+  x = -143
+  y = 280
+  width = 80
+  height = 45
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  contenu = pokemon_6
+}
+
+element {
+  element_type = pediaquete_carte
+  instance_identifier = pv_z_quetes
+  anchor_point = top-right
+  x = -574
+  y = 359
+  width = 268
+  height = 75
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  contenu = quetes
+}
+
+element {
+  element_type = pediaquete_carte
+  instance_identifier = pv_z_metiers
+  anchor_point = top-right
+  x = -275
+  y = 359
+  width = 205
+  height = 75
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  contenu = metiers
 }
