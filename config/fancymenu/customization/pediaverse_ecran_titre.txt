@@ -1,0 +1,536 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1797783743246
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  background_type = image
+  image_path = [source:local]/config/fancymenu/assets/pediaverse/fond_titre.gif
+  slide = false
+  repeat_texture = false
+  parallax = false
+  restart_animated_on_menu_load = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+customization {
+  action = setscale
+  scale = 2.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = modmenu_titlescreen_mods_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_playdemo_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = title_screen_copyright_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_branding_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+}
+
+element {
+  element_type = image
+  instance_identifier = pv_degrade
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 960
+  height = 540
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = [source:local]/config/fancymenu/assets/pediaverse/degrade.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = pv_chip_joueur
+  anchor_point = top-left
+  x = 24
+  y = 16
+  width = 190
+  height = 34
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = [source:local]/config/fancymenu/assets/pediaverse/chip_joueur.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = pv_discord
+  anchor_point = top-right
+  x = -155
+  y = 20
+  width = 75
+  height = 26
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  label = 
+  backgroundnormal = [source:local]/config/fancymenu/assets/pediaverse/discord.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/pediaverse/discord_survol.png
+  transparent_background = false
+  nine_slice_custom_background = false
+  restartbackgroundanimations = true
+  navigatable = true
+  button_element_executable_block_identifier = pv_discord_bloc
+  [executable_action_instance:pv_discord_action][action_type:openlink] = https://discord.gg/pwbqK6tHYe
+  [executable_block:pv_discord_bloc][type:generic] = [executables:pv_discord_action;]
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = pv_parametres
+  anchor_point = top-right
+  x = -56
+  y = 20
+  width = 93
+  height = 26
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  label = 
+  backgroundnormal = [source:local]/config/fancymenu/assets/pediaverse/parametres.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/pediaverse/parametres_survol.png
+  transparent_background = false
+  nine_slice_custom_background = false
+  restartbackgroundanimations = true
+  navigatable = true
+  button_element_executable_block_identifier = pv_parametres_bloc
+  [executable_action_instance:pv_parametres_action][action_type:opengui] = options_screen
+  [executable_block:pv_parametres_bloc][type:generic] = [executables:pv_parametres_action;]
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = pv_quitter
+  anchor_point = top-right
+  x = -24
+  y = 20
+  width = 26
+  height = 26
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  label = 
+  backgroundnormal = [source:local]/config/fancymenu/assets/pediaverse/quitter.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/pediaverse/quitter_survol.png
+  transparent_background = false
+  nine_slice_custom_background = false
+  restartbackgroundanimations = true
+  navigatable = true
+  button_element_executable_block_identifier = pv_quitter_bloc
+  [executable_action_instance:pv_quitter_action][action_type:quitgame] = 
+  [executable_block:pv_quitter_bloc][type:generic] = [executables:pv_quitter_action;]
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = pv_jouer
+  anchor_point = bottom-centered
+  x = 0
+  y = -86
+  width = 280
+  height = 61
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  label = 
+  backgroundnormal = [source:local]/config/fancymenu/assets/pediaverse/jouer.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/pediaverse/jouer_survol.png
+  transparent_background = false
+  nine_slice_custom_background = false
+  restartbackgroundanimations = true
+  navigatable = true
+  button_element_executable_block_identifier = pv_jouer_bloc
+  [executable_action_instance:pv_jouer_action][action_type:joinserver] = jensen-tommy.tun.ply.gg
+  [executable_block:pv_jouer_bloc][type:generic] = [executables:pv_jouer_action;]
+}
+
+element {
+  element_type = image
+  instance_identifier = pv_chip_alpha
+  anchor_point = bottom-centered
+  x = -41
+  y = -62
+  width = 48
+  height = 15
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = [source:local]/config/fancymenu/assets/pediaverse/chip_alpha.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = pv_chip_version
+  anchor_point = bottom-centered
+  x = 24
+  y = -62
+  width = 75
+  height = 15
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = [source:local]/config/fancymenu/assets/pediaverse/chip_version.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = pv_nouveautes
+  anchor_point = bottom-left
+  x = 24
+  y = -20
+  width = 270
+  height = 123
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = [source:local]/config/fancymenu/assets/pediaverse/panneau_nouveautes.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = pv_serveur
+  anchor_point = bottom-right
+  x = -24
+  y = -20
+  width = 235
+  height = 126
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = [source:local]/config/fancymenu/assets/pediaverse/panneau_serveur.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = pv_t_pseudo
+  anchor_point = top-left
+  x = 61
+  y = 21
+  width = 140
+  height = 12
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = {"placeholder":"playername"}
+  source_mode = direct
+  case_mode = normal
+  scale = 1.2
+  markdown_style_text_color = #FFF3DC
+  markdown_style_text_shadow = true
+  auto_line_wrapping = false
+  enable_scrolling = false
+  user_scrolling = false
+  interactable = false
+  remove_html_breaks = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = pv_t_statut
+  anchor_point = bottom-right
+  x = -28
+  y = -120
+  width = 80
+  height = 10
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = ^^^%n%{"placeholder":"serverstatus","values":{"ip":"jensen-tommy.tun.ply.gg"}}%n%^^^
+  source_mode = direct
+  case_mode = normal
+  scale = 1.0
+  markdown_style_text_color = #9CF5B8
+  markdown_style_text_shadow = true
+  auto_line_wrapping = false
+  enable_scrolling = false
+  user_scrolling = false
+  interactable = false
+  remove_html_breaks = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = pv_t_joueurs
+  anchor_point = bottom-right
+  x = -109
+  y = -82
+  width = 130
+  height = 20
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = {"placeholder":"serverplayercount","values":{"ip":"jensen-tommy.tun.ply.gg"}}
+  source_mode = direct
+  case_mode = normal
+  scale = 2.0
+  markdown_style_text_color = #FFC93C
+  markdown_style_text_shadow = true
+  auto_line_wrapping = false
+  enable_scrolling = false
+  user_scrolling = false
+  interactable = false
+  remove_html_breaks = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = pv_t_ping
+  anchor_point = bottom-right
+  x = -31
+  y = -82
+  width = 62
+  height = 20
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = {"placeholder":"serverping","values":{"ip":"jensen-tommy.tun.ply.gg"}}
+  source_mode = direct
+  case_mode = normal
+  scale = 2.0
+  markdown_style_text_color = #9CF5B8
+  markdown_style_text_shadow = true
+  auto_line_wrapping = false
+  enable_scrolling = false
+  user_scrolling = false
+  interactable = false
+  remove_html_breaks = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = pv_t_motd
+  anchor_point = bottom-right
+  x = -39
+  y = -39
+  width = 200
+  height = 12
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = {"placeholder":"servermotd","values":{"ip":"jensen-tommy.tun.ply.gg","line":"1"}}
+  source_mode = direct
+  case_mode = normal
+  scale = 1.0
+  markdown_style_text_color = #CFF6F2
+  markdown_style_text_shadow = true
+  auto_line_wrapping = false
+  enable_scrolling = false
+  user_scrolling = false
+  interactable = false
+  remove_html_breaks = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = pv_t_version
+  anchor_point = bottom-centered
+  x = 24
+  y = -65
+  width = 80
+  height = 8
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = ^^^%n%Version 0.37.21%n%^^^
+  source_mode = direct
+  case_mode = normal
+  scale = 0.8
+  markdown_style_text_color = #FFF3DC
+  markdown_style_text_shadow = true
+  auto_line_wrapping = false
+  enable_scrolling = false
+  user_scrolling = false
+  interactable = false
+  remove_html_breaks = true
+}
+
+element {
+  element_type = audio_v2
+  instance_identifier = pv_musique
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  audio_instance_pv_musique_piste = [source:local]/config/fancymenu/assets/pediaverse/musique_menu.ogg
+  audio_instance_weight_pv_musique_piste = 1.0
+  play_mode = normal
+  looping = true
+  sound_source = music
+  volume = 0.5
+}
+
+element {
+  element_type = music_controller
+  instance_identifier = pv_musique_mc
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  play_menu_music = false
+  play_world_music = true
+}

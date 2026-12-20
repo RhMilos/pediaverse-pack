@@ -170,3 +170,79 @@ metafile = true
 file = "mods/worldedit-mod-7.3.8.pw.toml"
 hash = "5c6eb2c52b43d9240f36d862c75b6837afa5de8c88c3dde4cbe6f479c76906c8"
 metafile = true
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "10b912217735203be8e3a5a623637ca95667e754913556a610ec0173e835fed8"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "9fe3f9040d4a250ee42ba4298de74e76483663da13b053b20cea7f3d4750fdb4"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/chip_alpha.png"
+hash = "0b65bfab764819a9447e562686edf1ddcfb08d4956bc9b538d358685c6c8f4b4"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/chip_joueur.png"
+hash = "335cf9660636798a3c4be37980ece49c922194a36f09dbf919ab8f113e6ba1a6"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/chip_version.png"
+hash = "678ccdde358d869e90e45bd0d866accdaac99b00b6cb6fe53d93bbb3deef7597"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/degrade.png"
+hash = "e3f425e1fc556959d26c929e49c60a84f3630c4841ca3ea8ac6330f76e05d89a"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/discord.png"
+hash = "6197076e50bea8646b3e87dfd46bc592a6a80f5fc7b08de0373cd1e3077df238"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/discord_survol.png"
+hash = "422da22c079ae82fe4951476662afa711563b51a7adf2c17b5534ea8bda2f8db"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/fond_titre.gif"
+hash = "cdbe839041eb709dd7edf55cc3cb9bd29c1cf620a008d77f3817d10b6645ef2b"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/jouer.png"
+hash = "9484111140b89642d70acf500b920864c6858ce880a78710d021e0bb155c47e7"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/jouer_survol.png"
+hash = "2263f1ae406a608c418ab39d0d0156d00568fc964526a3ffa2139a3ecc26104b"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/musique_menu.ogg"
+hash = "b0e669d706b1583db155f4270f0e6f278c76b497e6ae211aaf8516a01d365ff4"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/panneau_nouveautes.png"
+hash = "5a1f40feab3b099fc34e866a9ae2fb1218194d706f358fb0bc4e358e15a5fd65"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/panneau_serveur.png"
+hash = "bfac56d813b518964223a91b39e17c3fb0f5fa8eb3d0635723a81fada1a73941"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres.png"
+hash = "1a8d9c11f4d9472b6f9292a3b23167b38b3f71de3368e7654be7a10f31406cb0"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres_survol.png"
+hash = "d737315bae703173428b0c6f669fd65661db533feedc2488ec6f56ab466bd2ac"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/quitter.png"
+hash = "78779d4e13407a1f5a99cb0576b1737d6f926e77d17e277720f9ce8aedee7d35"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/quitter_survol.png"
+hash = "c3e224623fa4f044bf2bd631d6ac6dafcb4514d6f57dc2eda6798b5f84117d2c"
+
+[[files]]
+file = "config/fancymenu/customization/pediaverse_ecran_titre.txt"
+hash = "286b76a854fccdabf6088b3655fb38c055a3b9846659511df1bdacf452c71931"
