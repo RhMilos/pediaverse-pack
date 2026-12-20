@@ -173,11 +173,11 @@ metafile = true
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "0da1ca290038794d6867b5fc8b45da8e4504f32b99e6f2abbc870886226555da"
+hash = "dbc38362383c7c368e29a1c4ce6f4ad712e14b4005145bbd7e1780acdc4aadfb"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "9fe3f9040d4a250ee42ba4298de74e76483663da13b053b20cea7f3d4750fdb4"
+hash = "2a37fe9b8f1a3311c8534821f5343bfded8f991b0fc7d8161b22f573297b634c"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/chip_alpha.png"
@@ -221,11 +221,11 @@ hash = "b0e669d706b1583db155f4270f0e6f278c76b497e6ae211aaf8516a01d365ff4"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/panneau_nouveautes.png"
-hash = "5a1f40feab3b099fc34e866a9ae2fb1218194d706f358fb0bc4e358e15a5fd65"
+hash = "e98f8bed6aa1b2a20c6524f8a1653b1b44361142b0b92cd6c523a2d33289cb50"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/panneau_serveur.png"
-hash = "813b1e18c7b4b55caf3341e2468eb959b7ee41499207b078e33655a520e5dffc"
+hash = "5b65c6346eb7e4a76d5f33020f14f2a518049fbe89164e386d23d4d797d0f320"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/parametres.png"
@@ -237,11 +237,11 @@ hash = "d737315bae703173428b0c6f669fd65661db533feedc2488ec6f56ab466bd2ac"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/pastille_en_ligne.png"
-hash = "94ec2bc4b696cb5c4974d064f166e780307bf8f43a1a6b2d388e1ac47ca7b224"
+hash = "07972df5e421c9f4866b8905d3321855c4a22c95cb228c1fb52cbe7f914ba3af"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/pastille_hors_ligne.png"
-hash = "21e1837ff8a2ffd2098e7fab2ee9fcf45022e32ffc38ead4fa796017b32e482e"
+hash = "38b73785835730da4b2ec9ea92c86bd0049c074d9a13f04d1be43d7ef019f8a3"
 
 [[files]]
 file = "config/fancymenu/assets/pediaverse/quitter.png"
@@ -252,5 +252,325 @@ file = "config/fancymenu/assets/pediaverse/quitter_survol.png"
 hash = "c3e224623fa4f044bf2bd631d6ac6dafcb4514d6f57dc2eda6798b5f84117d2c"
 
 [[files]]
+file = "config/fancymenu/assets/pediaverse/chargement/astuce_1.png"
+hash = "8295e03cbb2bf32e1b5cc2c61d49c3dbe28e1f38ae91d8f04f817a2b989c2297"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/chargement/astuce_2.png"
+hash = "b6df24d8c912e8668c21041a2c09a6191999668ca9a774fa5e03de43cf26a815"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/chargement/astuce_3.png"
+hash = "6bca4a72105b4a5e4e50c2fdb83c518ac90c19b66c7cec9fba4edf7d377ee6f8"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/chargement/barre_fond.png"
+hash = "803846e8584938da40e9588e4ecfbbd24e437b0b3f87203bf1d527a662289fdf"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/chargement/barre_remplie.png"
+hash = "d51d8d3d22308757705adf982df3ed83a86f07585e283ad0056d4cc16e1a1cb2"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/chargement/chip_marque.png"
+hash = "9d1ab958733cb28ccd76df41626400e2d2c13b0e4042b547d9e10a19b293a8e9"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/chargement/spinner.gif"
+hash = "defeeb1e386233e5fbf04fa1c6f2ee172accf3e9292ca99b0af3973c1602ce33"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/chargement/titre_chargement.png"
+hash = "1d68f7eac4ad554adf46da6c84f5588c523f3e5e9369fede7ec94c7c792f3e20"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/connexion/annuler.png"
+hash = "d3ab6c9be92b2315067ff97b7f24a60a21f5cc91f331d731f030ab77a6eefd1e"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/connexion/annuler_survol.png"
+hash = "2b9d4bc933989246ce0576a4aac7a641c0de3f8d0678c6a05aeadde1abdcc586"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/connexion/fond_flou.jpg"
+hash = "3450005ba67201de55465f828c7e8f030a626f1b863668a7db044099678f66d9"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/connexion/panneau_carte.png"
+hash = "787cb1f0f8e03f9c74ec1571ce07d1bddecaefca31ec03f8c63aae37659bdd71"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/connexion/spinner_grand.gif"
+hash = "5dbd9f32f1130554e81b95a92e01ffe637a4cc6cbac5d9c95523fadb7b80d5d7"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/connexion/titre_connexion.png"
+hash = "b5dfae26b17bffdccf424aed9367d1b5152f7ea418a5b4b1cd698f352b81cbd4"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/bouton_mc.png"
+hash = "78ab65fc96fc1888e3fbdc6042d1516de55146de6bc2b9625acab063c490c4b6"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/bouton_mc_1x.png"
+hash = "27a0f70cbb618f211165828e6c301b8f6734acd4ea70e592cbb2bdb8b00d57cb"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/bouton_mc_inactif.png"
+hash = "38c949364a08b4b612bb6ce4bc5151c13b8db5847e33d6336646fdc0186c789d"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/bouton_mc_inactif_1x.png"
+hash = "d132a37683144ef54045f341958d5e5b758c5147f979ee348644f5354fa3d73c"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/bouton_mc_survol.png"
+hash = "21a6d1ec80af6983c9f076aea4f6da9d27a3616adfcf7e31e7bffb828e72dad0"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/bouton_mc_survol_1x.png"
+hash = "1b4fbb17f3697e9be41d4f2e0866bbc0b9479c292ffea0900cc00bef9eadf5d5"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/curseur_piste.png"
+hash = "58e30b67e2f2a59ef2b3e554bb4afba625ad570c896c26d509c4757c1e3ca936"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/curseur_piste_1x.png"
+hash = "2c5988a90763282b4df58bbe2fd3398c14315a27fc44c66ec714754074f2d8c3"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/curseur_poignee.png"
+hash = "abf5039f90b73d06c68fcb5784eb5f484ad029e869d707c055a39bcd92b0fe75"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/curseur_poignee_1x.png"
+hash = "7e1e86c615c67d10278f47de78694cbe1ec9e05b18d34cebb4c209d470eb90ee"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/curseur_poignee_survol.png"
+hash = "268ee9dcec9f0125d5c14da5b73744e7632cca5216add92f63a6b57e0e748227"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/curseur_poignee_survol_1x.png"
+hash = "8c9c87058e736397ef48212d6d355596b5b8692aeed0be3afeccb87744870fa1"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_accessibilite.png"
+hash = "9ea1a997a71c0809a5ab5e78a2509559b2c186318630cd32e4dcb29ac352ed93"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_accessibilite_actif.png"
+hash = "8c1243fddd875bbb3fc959c3e9c17c7cdae043708a8a86777f46c1f4bb7ba638"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_accessibilite_survol.png"
+hash = "8014b250cc13f39ab778e2ee971ad25ab94a9f695e601e7e2e35c7e9c3739bfa"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_commandes.png"
+hash = "8e0311682d4f1cf20c890b91ef10890249114a16ef0bf37bf929d27c903987cb"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_commandes_actif.png"
+hash = "905e6df3e6c88c2f2b2c71a65de4ee0853cf2199fdaecbfece7479cf6829c6ad"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_commandes_survol.png"
+hash = "e63c5485d994375f733919431c55f5c7034899ae0fcbad6d5ba311b8edbefec5"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_discussion.png"
+hash = "30aa97015d4e106a4d5c3d162de6b6cf5b3f4617214cb5722eb955db278fe5bf"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_discussion_actif.png"
+hash = "a46dcdff870c8827ac0d4101f312eb70f621aad5589b2f7f3de68dc30a9cd469"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_discussion_survol.png"
+hash = "363e8c0d7425e3fbd3aa7d121ee871985ff110479850aef9e2b04ff2cdf5a31f"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_graphismes.png"
+hash = "2236207a5c6972a3312a3ba3f545bd3d0284bc3b4a9c3e721b06d0d3bdceb168"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_graphismes_actif.png"
+hash = "c86786f579d0063a25f4fab11fce5bdac2a3294ddadf1c0900b8d0e3d34e0334"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_graphismes_survol.png"
+hash = "fe8d603f3bf6e412dafbb6f8ec250386628a1a259edb427f7c931ec60cdba230"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_langue.png"
+hash = "916b9d4450bd818a3fdb31167dabd10400280bd7e99c286ba32698e141671f6b"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_langue_actif.png"
+hash = "f92a15f4398a3f7c9f93debe1c20b5b11f2af7586495e750c4516756e07e364e"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_langue_survol.png"
+hash = "5ae952866fa1bfec6fa75d6555e005f34f7c21613103688974539418ee665bfa"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_packs.png"
+hash = "3321aeba4a25a25da3f5eb9fcd235b33765e4a78f3bcd13034b0fd088aae8d42"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_packs_actif.png"
+hash = "0da8d569ee7acfeef0fe7ee6c1de384cb022ddfcd55ced5592e35d4cc67897be"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_packs_survol.png"
+hash = "a9b9248bc2b864546d0815fd73ffdcc948c931f9d24808fafb724e3bafc9e1c7"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_skin.png"
+hash = "7f789a7a0a7e42187e389b5e49259a1cbc0e74f50b253962b154d02c76a16e47"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_skin_actif.png"
+hash = "726df8b921e3c5e12e476148a0a5cabd7b14ad7d4583a15cc77efb1d45f83ce5"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_skin_survol.png"
+hash = "37c2dd55e9341a344903c08d0ab089d953ca91c1e74e06393c2fb826920cdf21"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_son.png"
+hash = "efea91de901790271e9f9b7d2f8c1b8df79693ac4cec7d069615ba8060c8b10c"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_son_actif.png"
+hash = "add1031a5622f9a65e216c4b184c91b2c8a62bcc78a0f12862336dba03207f08"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/onglet_son_survol.png"
+hash = "bafa86077976dd9b49ee4dc79bef4456b9f723ea89f49d1efcc6a66045b44236"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/parametres/panneau_parametres.png"
+hash = "807dd9a0e649a158b9a7ff4aeba02a150a0fbd8abcc5258c2ae38e5b25691cd5"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pause/bouton_carte.png"
+hash = "6a08146ba1a45beeda2229ab3800f00ed8254877ed4d69e67b8b0cf13cbec3b0"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pause/bouton_carte_survol.png"
+hash = "616527172af484c326fafec72475fb55f2ca8daeab9fb72d2381b7d844d26ce5"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pause/bouton_deconnecter.png"
+hash = "09053a2868731ab554f287c5cfa22236e33ba912d2d374ef5242ed552f7b78ff"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pause/bouton_deconnecter_survol.png"
+hash = "4319882ffbdf6be42970a980b9a489c31ce89e2e1e29498e49b93e78eabe5f2d"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pause/bouton_parametres.png"
+hash = "51785475ecdfeff59e32a8b95889b02388f2ccd5e0d5efd7b1bc4f7346db000b"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pause/bouton_parametres_survol.png"
+hash = "97ff516d696a51ceb568976cb9d52e4ed267e1ffc89d3446adb4fe2825effb14"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pause/bouton_reprendre.png"
+hash = "cbdd4889d51dbaa74faabfcc7d32be9f2fc4c51654df599d4547398761904cb5"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pause/bouton_reprendre_survol.png"
+hash = "afaccd52de0864d554e960aa8c7199e70210440c4a51947dec742c1d7f54aa3c"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pause/carte_dresseur.png"
+hash = "dd4152bfa53233279b239b4ad6636f625411657c38403aa485af2961843884fb"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pause/titre_pause.png"
+hash = "8e7938a9070b434aa30069b2c93186b4aeda596b40657288ee2f0ca027c2d52e"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pause/touches.png"
+hash = "6f06fcbbc8283808b3c4819be2cb3c8dd735e5e60380ae441fd4c9f0988ec9db"
+
+[[files]]
+file = "config/fancymenu/assets/pediaverse/pause/voile_pause.png"
+hash = "236f210b7901b9dd0dd5697273e2b852de10ce9b7cac8d9da87075ec2abad764"
+
+[[files]]
 file = "config/fancymenu/customization/pediaverse_ecran_titre.txt"
 hash = "d895b678302e8f8e88b0e27274ec9ecda095d1defb0e7d7b2684e4297c007668"
+
+[[files]]
+file = "config/fancymenu/customization/pv_chargement.txt"
+hash = "321e64526d70e14509d94a98222241c3e2f7753065f7ba34587475414abcaed2"
+
+[[files]]
+file = "config/fancymenu/customization/pv_chargement_astuce_1.txt"
+hash = "2fee2d8c041bcd4cafa41f83a5fd68fd74daa5a2d6053569788a96c1e3b908cb"
+
+[[files]]
+file = "config/fancymenu/customization/pv_chargement_astuce_2.txt"
+hash = "15a8208624839a9b719f0c34aae1136497194e8e7f0d9029ddf63c47dea3bb05"
+
+[[files]]
+file = "config/fancymenu/customization/pv_chargement_astuce_3.txt"
+hash = "1004c4d3b48526205fb5b709a2797b7ec5eb9e1061f162fb88c72d5efd71c6d9"
+
+[[files]]
+file = "config/fancymenu/customization/pv_connexion.txt"
+hash = "35baffb30e3a98921699f076418d771dc7a85d4becdff80f05abeec98b0fb6a0"
+
+[[files]]
+file = "config/fancymenu/customization/pv_options.txt"
+hash = "573a3ae7f6df9cb5d9a9cf42d72b05ee4deb78eaf99e9ad0df17e371dbdfbe03"
+
+[[files]]
+file = "config/fancymenu/customization/pv_options_accessibilite.txt"
+hash = "be6d262d72c4b710222219ae06715dcae2b9a8417983177ab1b9c5178f65aadd"
+
+[[files]]
+file = "config/fancymenu/customization/pv_options_commandes.txt"
+hash = "9e1e82e8fddefc36bae38b30bcc7ad41df6e2074d78cde759e3dfcc39e9f9beb"
+
+[[files]]
+file = "config/fancymenu/customization/pv_options_discussion.txt"
+hash = "4d4645cff9f6b5a5c333df7265aa3e3ca6e7a37ad0bc3f558fe9f667d82b0913"
+
+[[files]]
+file = "config/fancymenu/customization/pv_options_graphismes.txt"
+hash = "4b46aaf270331915e288ab8b6db826c49d27a34b23cef0da0cf7db758cab5411"
+
+[[files]]
+file = "config/fancymenu/customization/pv_options_langue.txt"
+hash = "32ad9e5e4412d2c7a3ea94e64e0483912f9f40170be01677ca8565b7f5691320"
+
+[[files]]
+file = "config/fancymenu/customization/pv_options_packs.txt"
+hash = "36e97bbd018cab343fd3d1b53267336cb39c380d099b0605e74a73a9e11f5f7c"
+
+[[files]]
+file = "config/fancymenu/customization/pv_options_skin.txt"
+hash = "0bcc1173fd1ebd6c69914e90fcd6f0db3ab2ce553c0c8499c5ab5ed64678e8aa"
+
+[[files]]
+file = "config/fancymenu/customization/pv_options_son.txt"
+hash = "3a22e30e117676653f85650d508c8a5a402ce1f81b4738f11f890903ad47fa14"
+
+[[files]]
+file = "config/fancymenu/customization/pv_pause.txt"
+hash = "fb0f5a72dc281f695a5cefc45bbef614ae1da08f34ed1364f1c8a1972daf9424"
+
+[[files]]
+file = "config/fancymenu/customization/pv_terrain.txt"
+hash = "eb9e3e36d1d97a989737e4bf393515410782ea8504da72f357272836d55b13d9"
+
+[[files]]
+file = "config/fancymenu/customization/pv_terrain_local.txt"
+hash = "a1c5d1229dcb2bffc4dee0824d64f37b82c3774e26d803241c8324d4fb264c53"

@@ -1,0 +1,149 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = connect_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1797786305976
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  background_type = image
+  image_path = [source:local]/config/fancymenu/assets/pediaverse/connexion/fond_flou.jpg
+  slide = false
+  repeat_texture = false
+  parallax = false
+  restart_animated_on_menu_load = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+customization {
+  action = setscale
+  scale = 2.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 400382
+  is_hidden = true
+}
+
+element {
+  element_type = image
+  instance_identifier = pv_k_fond
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = %guiwidth%
+  height = %guiheight%
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = [source:local]/config/fancymenu/assets/pediaverse/connexion/fond_flou.jpg
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = pv_k_roue
+  anchor_point = top-centered
+  x = -33
+  y = 55
+  width = 66
+  height = 66
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = [source:local]/config/fancymenu/assets/pediaverse/connexion/spinner_grand.gif
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = pv_k_titre
+  anchor_point = top-centered
+  x = -225
+  y = 131
+  width = 450
+  height = 65
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = [source:local]/config/fancymenu/assets/pediaverse/connexion/titre_connexion.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = pv_k_carte
+  anchor_point = mid-centered
+  x = -315
+  y = -20
+  width = 630
+  height = 200
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  source = [source:local]/config/fancymenu/assets/pediaverse/connexion/panneau_carte.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = pv_k_annuler
+  anchor_point = bottom-left
+  x = 24
+  y = -48
+  width = 100
+  height = 28
+  stay_on_screen = false
+  appearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  load_once_per_session = false
+  label = 
+  backgroundnormal = [source:local]/config/fancymenu/assets/pediaverse/connexion/annuler.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/pediaverse/connexion/annuler_survol.png
+  transparent_background = false
+  nine_slice_custom_background = false
+  restartbackgroundanimations = true
+  navigatable = true
+  [executable_action_instance:pv_k_annuler_action0][action_type:mimicbutton] = connect_screen:400382
+  button_element_executable_block_identifier = pv_k_annuler_bloc
+  [executable_block:pv_k_annuler_bloc][type:generic] = [executables:pv_k_annuler_action0;]
+}
