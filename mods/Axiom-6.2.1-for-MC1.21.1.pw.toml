@@ -1,0 +1,8 @@
+name = "Axiom-6.2.1-for-MC1.21.1"
+filename = "Axiom-6.2.1-for-MC1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/N6n5dqoA/versions/J4zMEDdi/Axiom-6.2.1-for-MC1.21.1.jar"
+hash-format = "sha1"
+hash = "589e7d5d030f791712dca588ac1a7bf00e8700e3"
