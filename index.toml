@@ -11,11 +11,6 @@ hash = "5c9673fd01ed63c7a36c99148b05583cae8f650afd0899a7b71fb3c2bcdde242"
 metafile = true
 
 [[files]]
-file = "mods/Axiom-6.1.5-for-MC1.21.1.pw.toml"
-hash = "980f72ff08f7bbe5e4e236ab31ebfd3b8c9ff1bdc57ef6f6b04dd53089999afb"
-metafile = true
-
-[[files]]
 file = "mods/Axiom-6.2.1-for-MC1.21.1.pw.toml"
 hash = "6e37b6563c56b337fbc7568b60985d5942fe79df626dfd463a3ec59b567cbef1"
 metafile = true
