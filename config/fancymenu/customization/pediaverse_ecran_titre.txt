@@ -586,7 +586,7 @@ element {
   fade_in_v2 = no_fading
   fade_out = no_fading
   load_once_per_session = false
-  source = ^^^%n%Version 0.38.0%n%^^^
+  source = ^^^%n%Version 0.38.1%n%^^^
   source_mode = direct
   case_mode = normal
   scale = 0.7
