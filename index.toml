@@ -154,8 +154,8 @@ hash = "9d29ee23cceb481dde0d021a4d0b6bfe8827df22325d0ce3dc5b7cd3882df7dc"
 metafile = true
 
 [[files]]
-file = "mods/pediaquete-0.39.4.jar"
-hash = "4f867892a5febaf5cf1098231cdfe614798d85e88478ac0e779438f2394de6be"
+file = "mods/pediaquete-0.39.5.jar"
+hash = "a5df60e23a9888cec866e7553762c80d82134971fe5f21424e85ff8516c8b41f"
 
 [[files]]
 file = "mods/placeholder-api-2.4.2+1.21.pw.toml"
@@ -523,7 +523,7 @@ hash = "236f210b7901b9dd0dd5697273e2b852de10ce9b7cac8d9da87075ec2abad764"
 
 [[files]]
 file = "config/fancymenu/customization/pediaverse_ecran_titre.txt"
-hash = "9678135ce5352bd535904e68ef8c9826c79ee50f0ea94a06e1f22051757c9113"
+hash = "efd2a1709888ba2ab1691a57b90b9cc11003075a9c343e9262a3d29014f9a46f"
 
 [[files]]
 file = "config/fancymenu/customization/pv_chargement.txt"
