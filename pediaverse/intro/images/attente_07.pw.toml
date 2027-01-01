@@ -1,0 +1,8 @@
+name = "attente_07"
+filename = "attente_07.bin"
+side = "both"
+
+[download]
+url = "https://github.com/RhMilos/pediaverse-cinematiques/releases/download/intro-1/attente_07.bin"
+hash-format = "sha256"
+hash = "ddbcddd11aee7452e344fe3c96379a7378f0ac107ebe6ab07c83cf374200011f"

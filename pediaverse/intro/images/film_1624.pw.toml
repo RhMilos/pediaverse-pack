@@ -1,0 +1,8 @@
+name = "film_1624"
+filename = "film_1624.bin"
+side = "both"
+
+[download]
+url = "https://github.com/RhMilos/pediaverse-cinematiques/releases/download/intro-1/film_1624.bin"
+hash-format = "sha256"
+hash = "af8b9405a131ec7843733afbc69b645d8ceb7befa3042487c6c446d07a1a4cc9"

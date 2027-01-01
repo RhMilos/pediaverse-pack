@@ -154,8 +154,8 @@ hash = "9d29ee23cceb481dde0d021a4d0b6bfe8827df22325d0ce3dc5b7cd3882df7dc"
 metafile = true
 
 [[files]]
-file = "mods/pediaquete-0.39.16.jar"
-hash = "c33aa74c496c7682ede83392fb84ceab50bdf8ea355696fdc4a8933d08f89d4a"
+file = "mods/pediaquete-0.40.3.jar"
+hash = "455ade9e83d4e34206258856668b2202c2991ead2bb559d2eaad25b68a1c2b8b"
 
 [[files]]
 file = "mods/placeholder-api-2.4.2+1.21.pw.toml"
@@ -523,7 +523,7 @@ hash = "236f210b7901b9dd0dd5697273e2b852de10ce9b7cac8d9da87075ec2abad764"
 
 [[files]]
 file = "config/fancymenu/customization/pediaverse_ecran_titre.txt"
-hash = "47113ef7654398d11e0cb1317f8714ad446a90ac3641290631cf8d76ef6bb07c"
+hash = "356b77f93e52c43cdbbcf8cd880512764d06089bb2202561c3d1842c6667e6d1"
 
 [[files]]
 file = "config/fancymenu/customization/pv_chargement.txt"
@@ -620,3 +620,93 @@ hash = "87592de38fe956f309e46a38b4f71c4422fbc214a159e9eaf70c971246239270"
 [[files]]
 file = "config/fancymenu/customization/pv_terrain_local.txt"
 hash = "de32697772942791b95c8a641e2dbe7b042657ef82c00a14e6d9b421ad184476"
+
+[[files]]
+file = "pediaverse/intro/images/attente_01.pw.toml"
+hash = "dd86edb70bd3a50511baecc6164ffcf21e24c207f15ebaab5e259b200c18ebfe"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/attente_02.pw.toml"
+hash = "79628cd06b5318af0a27b4c16dac693dfb092fe6c7dac22c0823e5c9f274705a"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/attente_03.pw.toml"
+hash = "7d54344b0b5bda08d0124d4e9974f08a5da0a812283923a77b4f0932ea3fda9f"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/attente_04.pw.toml"
+hash = "20bf3351191709f7fcddd80deed02d32e6755aea07be65b66b022028497ca87e"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/attente_05.pw.toml"
+hash = "8317155af38d58159ed59d1a37c42fcb26701668ffe78187f99c6373d396a431"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/attente_06.pw.toml"
+hash = "3f94092f25912d1df30a46f526c495dd85281b5169b01c55389dce670c22bbae"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/attente_07.pw.toml"
+hash = "516fcaa1cd181c442c99864d01811c277f991eab36042e35274f36260c7af1c3"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/attente_08.pw.toml"
+hash = "86090eecd2e2db5661e31b6b69044e911d4a092b3c6ed8f924bd47fc729e1b6b"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/attente_09.pw.toml"
+hash = "00045a54818b473eb89f37d3e514f46e1c2bb9db4b07ab71e649ffd123a5c6c4"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/attente_10.pw.toml"
+hash = "2d22426a6fdb5a69457f51524df8615d842deefc847f1268c31550c320c4224a"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/attente_11.pw.toml"
+hash = "fc5c03de0717849f247a6bebe57416af1ee8e18997d58679f1d12de6c97de722"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/film_0124.pw.toml"
+hash = "cbe5e2083e47da452a9a5b36f956f34fcefc09738c8c7b29725d4066004d83c6"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/film_0424.pw.toml"
+hash = "e845398144ad3fe92a698c81e0fb7775fb5952b78dbf956d2b2633d6d89c31d1"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/film_0724.pw.toml"
+hash = "6a8346666eb80e108bd19d9bd720b9aed6b4a7adfd1fd20ea989470a8474c8aa"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/film_1024.pw.toml"
+hash = "53687697893e9ecdcc9232d49f4afb5bd15a247dc8f144e9dca726f955787194"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/film_1324.pw.toml"
+hash = "bba9e798211cf13b6a0ae9ea66cc454787cd1dabb1b760cf9dc4795326ce2ab2"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/film_1624.pw.toml"
+hash = "16d6d266b4749e98a2c84710121c93478c1304f9dd75a214e7309c7bec1a43fc"
+metafile = true
+
+[[files]]
+file = "pediaverse/intro/images/film_1924.pw.toml"
+hash = "ca3a949b5d6cf7f275412a8810ac419d4b54415abd79e1db2efa6e037a2c351d"
+metafile = true

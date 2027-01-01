@@ -10,7 +10,7 @@ $Auteur    = "PédiaVerse"
 $Minecraft = "1.21.1"
 $Fabric    = "0.20.1"
 # Dossiers envoyés aux joueurs (ceux qui n'existent pas sont ignorés)
-$Dossiers  = @("mods", "config", "resourcepacks", "shaderpacks")
+$Dossiers  = @("mods", "config", "resourcepacks", "shaderpacks", "pediaverse")
 # Fichiers donnés une seule fois (le joueur peut ensuite les changer)
 $UneFois   = @("options.txt", "servers.dat")
 # ---------------------------------------------------------------------
@@ -99,7 +99,8 @@ foreach ($j in $jars) {
 foreach ($d in $Dossiers) {
     if ($d -eq "mods" -or -not (Test-Path $d)) { continue }
     Get-ChildItem -LiteralPath $d -Recurse -File | ForEach-Object {
-        $entrees.Add("[[files]]`nfile = " + (Q (Relatif $_.FullName)) + "`nhash = " + (Q (Sha256 $_.FullName)) + "`n")
+        $lien = if ($_.Name -like "*.pw.toml") { "metafile = true`n" } else { "" }
+        $entrees.Add("[[files]]`nfile = " + (Q (Relatif $_.FullName)) + "`nhash = " + (Q (Sha256 $_.FullName)) + "`n" + $lien)
     }
 }
 foreach ($f in $UneFois) {
